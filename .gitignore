@@ -1,0 +1,15 @@
+# Output files
+output/
+
+# Logs
+*.log
+
+# Go build artifacts
+*.exe
+*.out
+*.test
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
